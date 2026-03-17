@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VOGUE & VEIL | Premium Fashion House</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: #fafafa; color: #1a1a1a; scroll-behavior: smooth; }
+        h1, h2, .font-serif { font-family: 'Playfair Display', serif; }
+        .hero-zoom { transition: transform 20s ease-out; }
+        .hero-container:hover .hero-zoom { transform: scale(1.1); }
+        .nav-link { position: relative; }
+        .nav-link::after { content: ''; position: absolute; width: 0; height: 1px; bottom: -2px; left: 0; background-color: #000; transition: width 0.3s; }
+        .nav-link:hover::after { width: 100%; }
+    </style>
+</head>
+<body>
+
+    <header class="fixed w-full top-0 z-50 bg-white/80 backdrop-blur-md border-b border-gray-100">
+        <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="text-2xl font-bold tracking-[0.2em] uppercase">Vogue & Veil</div>
+            <div class="hidden md:flex space-x-10 text-xs font-semibold uppercase tracking-widest">
+                <a href="#" class="nav-link">Collection</a>
+                <a href="#" class="nav-link">Our Story</a>
+                <a href="#" class="nav-link">Lookbook</a>
+                <a href="#" class="nav-link">Contact</a>
+            </div>
+            <div class="flex items-center space-x-6">
+                <span class="text-xs font-bold uppercase tracking-widest">+94 11 234 5678</span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="relative h-screen overflow-hidden hero-container">
+        <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=2070&auto=format&fit=crop" 
+             class="absolute inset-0 w-full h-full object-cover hero-zoom" alt="Fashion">
+        <div class="absolute inset-0 bg-black/20"></div>
+        <div class="absolute inset-0 flex flex-col justify-center items-center text-center text-white px-6">
+            <h1 class="text-6xl md:text-9xl font-bold leading-tight mb-6">Elegance <br><span class="italic font-normal">Reimagined.</span></h1>
+            <p class="max-w-xl text-lg font-light tracking-wide mb-10 opacity-90">Discover our new Spring/Summer collection featuring ethically sourced fabrics and timeless silhouettes.</p>
+            <a href="#collection" class="px-12 py-4 bg-white text-black text-xs font-bold uppercase tracking-[0.3em] hover:bg-black hover:text-white transition-all duration-500">Shop Collection</a>
+        </div>
+    </section>
+
+    <section id="collection" class="py-32 max-w-7xl mx-auto px-6">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-16">
+            <div>
+                <span class="text-xs font-bold uppercase tracking-widest text-gray-400 mb-4 block">Seasonal Picks</span>
+                <h2 class="text-5xl">The Signature Series</h2>
+            </div>
+            <p class="max-w-sm text-gray-500 text-sm mt-6 md:mt-0">Refined essentials designed for the modern individual who values quality over quantity.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden bg-gray-100 mb-6">
+                    <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?q=80&w=1010&auto=format&fit=crop" 
+                         class="w-full h-[500px] object-cover group-hover:scale-105 transition duration-700" alt="Clothes">
+                </div>
+                <h3 class="text-sm font-semibold uppercase tracking-wider mb-1">Ivory Silk Blouse</h3>
+                <p class="text-gray-400 text-sm">$280.00</p>
+            </div>
+            <div class="group cursor-pointer translate-y-12">
+                <div class="overflow-hidden bg-gray-100 mb-6">
+                    <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=987&auto=format&fit=crop" 
+                         class="w-full h-[500px] object-cover group-hover:scale-105 transition duration-700" alt="Fashion">
+                </div>
+                <h3 class="text-sm font-semibold uppercase tracking-wider mb-1">Tailored Wool Coat</h3>
+                <p class="text-gray-400 text-sm">$850.00</p>
+            </div>
+            <div class="group cursor-pointer">
+                <div class="overflow-hidden bg-gray-100 mb-6">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1020&auto=format&fit=crop" 
+                         class="w-full h-[500px] object-cover group-hover:scale-105 transition duration-700" alt="Style">
+                </div>
+                <h3 class="text-sm font-semibold uppercase tracking-wider mb-1">Linen Resort Set</h3>
+                <p class="text-gray-400 text-sm">$420.00</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-white border-t border-gray-100 pt-24 pb-12">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <div class="text-xl font-bold uppercase tracking-[0.2em] mb-8">Vogue & Veil</div>
+            <div class="flex justify-center space-x-10 text-[10px] font-bold uppercase tracking-widest text-gray-400 mb-16">
+                <a href="#">Instagram</a>
+                <a href="#">Pinterest</a>
+                <a href="#">Twitter</a>
+            </div>
+            
+            <div class="border-t border-gray-50 pt-12 flex flex-col md:flex-row justify-between items-center text-[10px] font-bold uppercase tracking-widest text-gray-400">
+                <p>&copy; 2026 Vogue & Veil Boutique. All Rights Reserved.</p>
+                <div class="mt-8 md:mt-0 text-right">
+                    <p class="text-black mb-1">Designed & Developed by Thrishal</p>
+                    <p>thrishalnethsara@gmail.com</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
